@@ -140,3 +140,7 @@ vite.config.ts.timestamp-*
 api
 
 **/tmp/**
+
+.nvmrc
+
+uploads/

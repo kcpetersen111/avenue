@@ -1,0 +1,38 @@
+:root {
+    --primary: #3b3f8f;
+    --primary-active: #4b4fb0;
+    --primary-hover: #454aa3;
+    --primary-disabled: #565a8a;
+
+    /* Secondary accent hue — used for links, "shared" badges, and other
+       highlights that shouldn't compete with primary action buttons. */
+    --accent: #6b6fe6;
+    --accent-hover: #8b8ef0;
+    --accent-active: #5457c9;
+
+    --success: #3DA35D;
+    --success-hover: #4CB86E;
+    --success-bg: rgba(61, 163, 93, 0.15);
+
+    --danger: #E5484D;
+    --danger-hover: #F2646A;
+    --danger-active: #C93A3F;
+    --danger-bg: rgba(229, 72, 77, 0.15);
+
+    --text: #e8e8ec;
+    --text-secondary: #9497a6;
+    --text-tertiary: #7d7f8c;
+
+    --gray: #17181c;
+    --gray-2: #22242b;
+    --gray-3: #282a33;
+    --gray-4: #35374a;
+    --gray-5: #44465c;
+
+    /* Elevation — depth increases with each step, layered on top of the
+       flat --gray-* background steps so raised surfaces (cards, modals,
+       dropdowns) actually read as raised instead of just "a lighter gray". */
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.28);
+    --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.36);
+    --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.44);
+}
